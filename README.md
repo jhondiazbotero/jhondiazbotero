@@ -30,6 +30,7 @@ Llevo más de 8 años construyendo, modernizando y estabilizando aplicaciones de
 |---|---|---|
 | [Citas API](https://github.com/jhondiazbotero/citas-api-dotnet) | API para reservar citas en un consultorio. Nadie puede reservar la misma hora dos veces, aunque dos personas lo intenten en el mismo instante. | .NET 10, PostgreSQL, EF Core, JWT, Testcontainers, Docker |
 | [Consultas lentas en PostgreSQL](https://github.com/jhondiazbotero/consultas-lentas-postgres) | Ocho consultas que se ponen lentas con un millón de pedidos, cada una con su arreglo medido y la prueba de que devuelve las mismas filas. | PostgreSQL 18, SQL, .NET 10, Testcontainers, GitHub Actions |
+| [Azar · ruleta, dados y más](https://github.com/jhondiazbotero/ruleta-y-dados) ([úsala aquí](https://jhondiazbotero.github.io/ruleta-y-dados/)) | Seis herramientas para decidir al azar: ruleta con pesos, dados 3D de 2 a 100 caras con texto y color por cara, moneda con relieve, números al azar, barajar y echar suertes. Se instala como app y funciona sin internet. | JavaScript sin dependencias, Canvas 2D, CSS 3D, PWA |
 
 ## Cómo trabajo
 
